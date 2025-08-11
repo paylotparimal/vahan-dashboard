@@ -1,0 +1,6 @@
+playwright>=1.39.0
+pandas==2.2.2
+streamlit==1.26.1
+plotly==5.16.1
+numpy==1.26.2
+requests==2.31.0
